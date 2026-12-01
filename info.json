@@ -2306,7 +2306,13 @@
     "valor": 90000,
     "pdf": "",
     "instrucciones": "",
-    "preference_id": "MPCL78"
+    "preference_id": "MPCL78",
+    "evidencias": [
+    { "tipo": "imagen", "url": "/images/evi/challenger/65kg85/65kg85 1.jpeg", "titulo": "TV 65KG85 funcionando correctamente" },
+    { "tipo": "imagen", "url": "/images/evi/challenger/65kg85/65kg85 2.jpeg", "titulo": "TV 65KG85 funcionando correctamente" },
+    { "tipo": "imagen", "url": "/images/evi/challenger/65kg85/65kg85 3.jpeg", "titulo": "TV 65KG85 funcionando correctamente" },
+    { "tipo": "imagen", "url": "/images/evi/challenger/65kg85/65kg85.jpeg", "titulo": "TV 65KG85 funcionando correctamente" }
+  ]
   },
   "UHD 50KG85 BT GOOGLE T2": {
     "brand": "Challenger",
@@ -2318,7 +2324,13 @@
     "valor": 85000,
     "pdf": "",
     "instrucciones": "",
-    "preference_id": "MPCL78"
+    "preference_id": "MPCL78",
+    "evidencias": [
+    { "tipo": "imagen", "url": "/images/evi/challenger/50kg85/50kg85 1.jpeg", "titulo": "TV 50KG85 funcionando correctamente" },
+    { "tipo": "imagen", "url": "/images/evi/challenger/50kg85/50kg85 2.jpeg", "titulo": "TV 50KG85 funcionando correctamente" },
+    { "tipo": "imagen", "url": "/images/evi/challenger/50kg85/50kg85 3.jpeg", "titulo": "TV 50KG85 funcionando correctamente" },
+    { "tipo": "imagen", "url": "/images/evi/challenger/50kg85/50kg85 4.jpeg", "titulo": "TV 50KG85 funcionando correctamente" }
+  ]
   },
   "UHD 50TG80 BT GOOGLE TV T2": {
     "brand": "Challenger",
