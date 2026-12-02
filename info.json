@@ -482,7 +482,13 @@
     "valor": 75000,
     "pdf": "",
     "instrucciones": "",
-    "preference_id": "MPKL75"
+    "preference_id": "MPKL75",
+    "evidencias": [
+    { "tipo": "imagen", "url": "/images/evi/challenger/k-gtv43fhd/1.jpeg", "titulo": "Instalación del software en televisor KALLEY k-GTV43FHD." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/k-gtv43fhd/2.jpeg", "titulo": "Falla inicial: Televisor bloqueado en logo de Google TV" },
+    { "tipo": "imagen", "url": "/images/evi/challenger/k-gtv43fhd/3.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/k-gtv43fhd/4.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
+  ]
   },
   "K-GTV43UHDQ": {
     "brand": "Kalley",
@@ -2294,7 +2300,13 @@
     "valor": 75000,
     "pdf": "",
     "instrucciones": "",
-    "preference_id": "MPCL75"
+    "preference_id": "MPCL75",
+    "evidencias": [
+    { "tipo": "imagen", "url": "/images/evi/challenger/40tg81/40tg81.jpeg", "titulo": "Instalación del software en televisor CHALLENGER 40TG81." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/40tg81/40tg81 1.jpeg", "titulo": "Falla inicial: Televisor bloqueado en modo Recovery." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/40tg81/40tg81 3.jpeg", "titulo": "Configuración del sistema operativo y parámetros iniciales." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/40tg81/40tg81 2.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
+  ]
   },
   "UHD 65KG85 BT GOOGLE T2": {
     "brand": "Challenger",
@@ -2308,10 +2320,10 @@
     "instrucciones": "",
     "preference_id": "MPCL78",
     "evidencias": [
-    { "tipo": "imagen", "url": "/images/evi/challenger/65kg85/65kg85 1.jpeg", "titulo": "TV 65KG85 funcionando correctamente" },
-    { "tipo": "imagen", "url": "/images/evi/challenger/65kg85/65kg85 2.jpeg", "titulo": "TV 65KG85 funcionando correctamente" },
-    { "tipo": "imagen", "url": "/images/evi/challenger/65kg85/65kg85 3.jpeg", "titulo": "TV 65KG85 funcionando correctamente" },
-    { "tipo": "imagen", "url": "/images/evi/challenger/65kg85/65kg85.jpeg", "titulo": "TV 65KG85 funcionando correctamente" }
+    { "tipo": "imagen", "url": "/images/evi/challenger/65kg85/65kg85 1.jpeg", "titulo": "Instalación del software en televisor CHALLENGER 65KG85." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/65kg85/65kg85 2.jpeg", "titulo": "Configuración del sistema operativo y parámetros iniciales." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/65kg85/65kg85 3.jpeg", "titulo": "Configuración del sistema operativo y parámetros iniciales." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/65kg85/65kg85.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
   ]
   },
   "UHD 50KG85 BT GOOGLE T2": {
@@ -2326,9 +2338,9 @@
     "instrucciones": "",
     "preference_id": "MPCL78",
     "evidencias": [
-    { "tipo": "imagen", "url": "/images/evi/challenger/50kg85/50kg85 1.jpeg", "titulo": "TV 50KG85 funcionando correctamente" },
-    { "tipo": "imagen", "url": "/images/evi/challenger/50kg85/50kg85 2.jpeg", "titulo": "TV 50KG85 funcionando correctamente" },
-    { "tipo": "imagen", "url": "/images/evi/challenger/50kg85/50kg85 3.jpeg", "titulo": "TV 50KG85 funcionando correctamente" }
+    { "tipo": "imagen", "url": "/images/evi/challenger/50kg85/50kg85 1.jpeg", "titulo": "Configuración del sistema operativo y parámetros iniciales." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/50kg85/50kg85 2.jpeg", "titulo": "Configuración del sistema operativo y parámetros iniciales." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/50kg85/50kg85 3.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
   ]
   },
   "UHD 50TG80 BT GOOGLE TV T2": {
@@ -2499,8 +2511,8 @@
     "instrucciones": "",
     "preference_id": "MPCL70",
     "evidencias": [
-    { "tipo": "imagen", "url": "/images/evi/challenger/32d28/32d28.jpeg", "titulo": "Proceso de onstalación" },
-    { "tipo": "imagen", "url": "/images/evi/challenger/32d28/32d28 1.jpeg", "titulo": "TV LD32D28 funcionando correctamente" }
+    { "tipo": "imagen", "url": "/images/evi/challenger/32d28/32d28.jpeg", "titulo": "Instalación del software en televisor CHALLENGER LD 32D28 SMART T2." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/32d28/32d28 1.jpeg", "titulo": "Funcionamiento correcto del televisor" }
   ]
   },
   "LD 43D14 T2 SMART": {
