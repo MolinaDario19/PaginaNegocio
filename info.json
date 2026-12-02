@@ -2497,7 +2497,11 @@
     "valor": 70000,
     "pdf": "",
     "instrucciones": "",
-    "preference_id": "MPCL70"
+    "preference_id": "MPCL70",
+    "evidencias": [
+    { "tipo": "imagen", "url": "/images/evi/challenger/32d28/32d28.jpeg", "titulo": "Proceso de onstalación" },
+    { "tipo": "imagen", "url": "/images/evi/challenger/32d28/32d28 1.jpeg", "titulo": "TV LD32D28 funcionando correctamente" }
+  ]
   },
   "LD 43D14 T2 SMART": {
     "brand": "Challenger",
