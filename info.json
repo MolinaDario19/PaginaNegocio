@@ -2367,11 +2367,11 @@
     "instrucciones": "",
     "preference_id": "MPCL78",
     "evidencias": [
-    { "tipo": "imagen", "url": "/images/evi/challenger/32kg90/1.jpeg", "titulo": "Instalación del software en televisor CHALLENGER 32KG90 BT GOOGLE T2." },
-    { "tipo": "imagen", "url": "/images/evi/challenger/32kg90/2.jpeg", "titulo": "Falla inicial: Televisor bloqueado en modo Recovery." },
-    { "tipo": "imagen", "url": "/images/evi/challenger/32kg90/3.jpeg", "titulo": "Configuración del sistema operativo y parámetros iniciales." },
-    { "tipo": "imagen", "url": "/images/evi/challenger/32kg90/4.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
-    { "tipo": "imagen", "url": "/images/evi/challenger/32kg90/5.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
+    { "tipo": "imagen", "url": "/images/evi/challenger/32KG90/1.jpeg", "titulo": "Instalación del software en televisor CHALLENGER 32KG90 BT GOOGLE T2." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/32KG90/2.jpeg", "titulo": "Falla inicial: Televisor bloqueado en modo Recovery." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/32KG90/3.jpeg", "titulo": "Configuración del sistema operativo y parámetros iniciales." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/32KG90/4.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
+    { "tipo": "imagen", "url": "/images/evi/challenger/32KG90/5.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
      ]
   },
   "FHD 40KG90 BT T2": {
