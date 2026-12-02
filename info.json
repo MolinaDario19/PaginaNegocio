@@ -484,10 +484,10 @@
     "instrucciones": "",
     "preference_id": "MPKL75",
     "evidencias": [
-    { "tipo": "imagen", "url": "/images/evi/challenger/k-gtv43fhd/1.jpeg", "titulo": "Instalación del software en televisor KALLEY k-GTV43FHD." },
-    { "tipo": "imagen", "url": "/images/evi/challenger/k-gtv43fhd/2.jpeg", "titulo": "Falla inicial: Televisor bloqueado en logo de Google TV" },
-    { "tipo": "imagen", "url": "/images/evi/challenger/k-gtv43fhd/3.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
-    { "tipo": "imagen", "url": "/images/evi/challenger/k-gtv43fhd/4.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
+    { "tipo": "imagen", "url": "/images/evi/kalley/k-gtv43fhd/1.jpeg", "titulo": "Instalación del software en televisor KALLEY k-GTV43FHD." },
+    { "tipo": "imagen", "url": "/images/evi/kalley/k-gtv43fhd/2.jpeg", "titulo": "Falla inicial: Televisor bloqueado en logo de Google TV" },
+    { "tipo": "imagen", "url": "/images/evi/kalley/k-gtv43fhd/3.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
+    { "tipo": "imagen", "url": "/images/evi/kalley/k-gtv43fhd/4.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
   ]
   },
   "K-GTV43UHDQ": {
