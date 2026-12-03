@@ -470,7 +470,13 @@
     "valor": 75000,
     "pdf": "",
     "instrucciones": "",
-    "preference_id": "MPKL75"
+    "preference_id": "MPKL75",
+    "evidencias": [
+    { "tipo": "imagen", "url": "/images/evi/kalley/40g200/1.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40g200/2.jpeg", "titulo": "Evidencia falla inicial: Televisor bloqueado en modo Recovery." },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40g200/3.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40g200/4.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
+  ]
   },
   "K-GTV43FHD": {
     "brand": "Kalley",
@@ -788,7 +794,13 @@
     "valor": 75000,
     "pdf": "",
     "instrucciones": "",
-    "preference_id": "MPKL75"
+    "preference_id": "MPKL75",
+    "evidencias": [
+    { "tipo": "imagen", "url": "/images/evi/kalley/40g200/1.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40g200/2.jpeg", "titulo": "Evidencia falla inicial: Televisor bloqueado en modo Recovery." },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40g200/3.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40g200/4.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
+  ]
   },
   "40GQ200": {
     "brand": "Kalley",
@@ -800,7 +812,14 @@
     "valor": 75000,
     "pdf": "",
     "instrucciones": "",
-    "preference_id": "MPKL75"
+    "preference_id": "MPKL75",
+    "evidencias": [
+    { "tipo": "imagen", "url": "/images/evi/kalley/40gq200/1.jpeg", "titulo": "Instalación del software en televisor KALLEY 40GQ200." },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40gq200/2.jpeg", "titulo": "Falla inicial: Televisor bloqueado en logo de Google TV" },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40gq200/5.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40gq200/4.jpeg", "titulo": "Evidencia falla inicial: Televisor bloqueado en logo de Google TV" },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40gq200/3.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
+  ]
   },
   "43G200": {
     "brand": "Kalley",
