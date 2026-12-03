@@ -473,8 +473,8 @@
     "preference_id": "MPKL75",
     "evidencias": [
     { "tipo": "imagen", "url": "/images/evi/kalley/40g200/1.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
-    { "tipo": "imagen", "url": "/images/evi/kalley/40g200/2.jpeg", "titulo": "Evidencia falla inicial: Televisor bloqueado en modo Recovery." },
-    { "tipo": "imagen", "url": "/images/evi/kalley/40g200/3.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40g200/3.jpeg", "titulo": "Evidencia falla inicial: Televisor bloqueado en modo Recovery." },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40g200/2.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
     { "tipo": "imagen", "url": "/images/evi/kalley/40g200/4.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
   ]
   },
@@ -816,8 +816,8 @@
     "evidencias": [
     { "tipo": "imagen", "url": "/images/evi/kalley/40gq200/1.jpeg", "titulo": "Instalación del software en televisor KALLEY 40GQ200." },
     { "tipo": "imagen", "url": "/images/evi/kalley/40gq200/2.jpeg", "titulo": "Falla inicial: Televisor bloqueado en logo de Google TV" },
-    { "tipo": "imagen", "url": "/images/evi/kalley/40gq200/5.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
     { "tipo": "imagen", "url": "/images/evi/kalley/40gq200/4.jpeg", "titulo": "Evidencia falla inicial: Televisor bloqueado en logo de Google TV" },
+    { "tipo": "imagen", "url": "/images/evi/kalley/40gq200/5.jpeg", "titulo": "Sistema operativo restaurado y televisor funcionando correctamente." },
     { "tipo": "imagen", "url": "/images/evi/kalley/40gq200/3.jpeg", "titulo": "Identificación de datos de fabricación y características técnicas." }
   ]
   },
@@ -2445,8 +2445,20 @@
     "software": "upgrade_image_no_tvcertificate.pkg",
     "main": "",
     "estado": "Disponible",
-    "precio": "90.000 COP",
-    "valor": 90000,
+    "precio": "95.000 COP",
+    "valor": 95000,
+    "pdf": "",
+    "instrucciones": "",
+    "preference_id": "MPCL78"
+  },
+  "QLED 58KG290 BT T2": {
+    "brand": "Challenger",
+    "modelo": "QLED 58KG290 BT T2",
+    "software": "upgrade_image_no_tvcertificate.pkg",
+    "main": "9603-T12E",
+    "estado": "Disponible",
+    "precio": "95.000 COP",
+    "valor": 95000,
     "pdf": "",
     "instrucciones": "",
     "preference_id": "MPCL78"
