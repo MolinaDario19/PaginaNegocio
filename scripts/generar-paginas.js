@@ -951,7 +951,7 @@ function renderModelo(grupo, actual) {
     Muchas gracias.`);
   const waVideo = waLink(`Hola DigitalElectronics, necesito una videollamada para guiarme con el software de mi TV ${nombre} ${modelo}`);
 
-  const metaDesc = `Software original para el Smart TV ${nombre} ${modelo}${pulg ? ` de ${pulg} pulgadas` : ""}. Solución para pantalla negra, bloqueos, reinicios o TV que no enciende. Precio ${precioTxt}. Guía por WhatsApp, llamada o videollamada.`;
+  const metaDesc = `Software original para el Smart TV ${nombre} ${modelo}${pulg ? ` de ${pulg} pulgadas` : ""}. Solución para televisores bloqueados en el logo, errores de Recovery, actualizaciones fallidas, reinicios constantes o TV que no enciende. Precio ${precioTxt}. Asistencia técnica guiada por WhatsApp, llamada o videollamada.`;
 
 
   const producto = {
