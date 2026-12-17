@@ -68,11 +68,13 @@ const PLANTILLA_PORTADA = path.join(__dirname, "plantillas", "productos.template
 //   usa los archivos de /images/marcas/{slug}/ (ver imagenesDeMarca más abajo).
 const MARCAS = [
   { nombre: "Kalley", slug: "kalley", logo: "/images/Kalley2.JPG", prefijos: ["K-"] },
-  { nombre: "Hyundai", slug: "hyundai", logo: "/images/Hyundai.jpg", prefijos: ["HYLED"] },
   { nombre: "Challenger", slug: "challenger", logo: "/images/Logo_Challenger.jpg" },
+  { nombre: "Hyundai", slug: "hyundai", logo: "/images/Hyundai.jpg", prefijos: ["HYLED"] },
   { nombre: "JVC", slug: "jvc", logo: "/images/logo-jvc.jpg", prefijos: ["LT-"] },
   { nombre: "Olimpo", slug: "olimpo", logo: "/images/logos olimpo.png" },
   { nombre: "Caixun", slug: "caixun", logo: "/images/logo caixun.png", prefijos: ["CX", "C"] },
+  { nombre: "Exclusiv", slug: "exclusiv", logo: "/images/exclusiv.jpg", prefijos: ["EX", "E"] },
+  { nombre: "Visivo", slug: "visivo", logo: "/images/visivo logo.png", prefijos: ["VTL"] },
 ];
 
 // Marcas con página hecha a mano (no salen de info.json). Solo aparecen como tarjeta.
@@ -83,7 +85,7 @@ const MARCAS_EXTERNAS = [
 // Páginas fijas que van al sitemap además de las generadas
 const PAGINAS_FIJAS = [
   { url: "/", prioridad: "1.0" },
-  { url: "/tcl", prioridad: "0.8" },
+  { url: "/products", prioridad: "0.8" },
   { url: "/Soluciones", prioridad: "0.7" },
   { url: "/Contact", prioridad: "0.6" },
   // Mientras SoftwareTv.html siga activa, déjala aquí. Quítala cuando la reemplace la portada nueva.
