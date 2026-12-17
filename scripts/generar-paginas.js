@@ -70,11 +70,11 @@ const MARCAS = [
   { nombre: "Kalley", slug: "kalley", logo: "/images/Kalley2.JPG", prefijos: ["K-"] },
   { nombre: "Challenger", slug: "challenger", logo: "/images/Logo_Challenger.jpg" },
   { nombre: "Hyundai", slug: "hyundai", logo: "/images/Hyundai.jpg", prefijos: ["HYLED"] },
-  { nombre: "JVC", slug: "jvc", logo: "/images/logo-jvc.jpg", prefijos: ["LT-"] },
+  { nombre: "JVC", slug: "jvc", logo: "/images/logo jvc.png", prefijos: ["LT-"] },
   { nombre: "Olimpo", slug: "olimpo", logo: "/images/logos olimpo.png" },
   { nombre: "Caixun", slug: "caixun", logo: "/images/logo caixun.png", prefijos: ["CX", "C"] },
-  { nombre: "Exclusiv", slug: "exclusiv", logo: "/images/exclusiv.jpg", prefijos: ["EX", "E"] },
-  { nombre: "Visivo", slug: "visivo", logo: "/images/visivo logo.png", prefijos: ["VTL"] },
+  { nombre: "Exclusiv", slug: "exclusiv", logo: "/images/Logo Exclusiv.png", prefijos: ["EX", "E"] },
+  { nombre: "Visivo", slug: "visivo", logo: "/images/logo visivo.png", prefijos: ["VTL"] },
 ];
 
 // Marcas con página hecha a mano (no salen de info.json). Solo aparecen como tarjeta.
