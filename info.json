@@ -4219,6 +4219,18 @@
     "instrucciones": "",
     "preference_id": "MPHY75"
   },
+  "HYLED6509G4KM": {
+    "brand": "Hyundai",
+    "modelo": "HYLED6509G4KM",
+    "software": " install.img",
+    "main": "P200-2851AV6.2",
+    "estado": "Disponible",
+    "precio": "83.000 COP",
+    "valor": 83000,
+    "pdf": "",
+    "instrucciones": "",
+    "preference_id": "MPHY75"
+  },
   "HYLED50104K": {
     "brand": "Hyundai",
     "modelo": "HYLED50104K",
